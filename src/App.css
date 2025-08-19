@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: black;
+  color: white;
+}
+
+.container {
+  display: flex;
+  width: 100vw;        
+  min-height: 100vh;
+}
+
+.main-content section {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 20px;
+  overflow-x: hidden;
+}
+
+.banner {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+aside {
+  width: 20%;
+  background-color: black;
+
+  flex-shrink: 0;  
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: calc(80% - 40px); 
+  background-color: #505053;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  box-sizing: border-box; 
+}

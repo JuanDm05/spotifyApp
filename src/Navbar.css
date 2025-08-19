@@ -1,0 +1,49 @@
+/* Navbar.css */
+aside {
+  width: 20%;
+  height: 100vh;
+  background-color: black;
+  padding: 10px 20px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu a {
+  color: #ccc;
+  text-decoration: none;
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+
+.menu a span {
+  margin-right: 10px;
+}
+
+.menu a.active {
+  background-color: #282828;
+  border-radius: 5px;
+  color: white;
+}
+
+.menu a:hover {
+  color: white;
+}
+
+.logo_spotify {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #282828;
+  margin-bottom: 15px;
+}
+
+.logo_spotify img {
+  width: 120px;
+  height: auto;
+}
